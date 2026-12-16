@@ -16,3 +16,8 @@ Building open-source tools for Arabic-speaking developers and AI-assisted develo
 - **[env-check-kit](https://github.com/6afe/env-check-kit)** — validate and compare `.env` files; catch leaked secrets before deploy.
 
 All libraries are zero-dependency, typed, and tested. Issues and pull requests are welcome.
+
+## Game development libraries
+
+- **[loot-table-kit](https://github.com/6afe/loot-table-kit)** — deterministic loot tables, seeded RNG, pity systems and dice for games.
+- **[game-arabizer](https://github.com/6afe/game-arabizer)** — AI-powered, context-aware Arabic localization pipeline for games.
